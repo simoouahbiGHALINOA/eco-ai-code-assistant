@@ -1,5 +1,7 @@
-# Adewale Abati
+# ECO-SYS AI Code Assistant
 
-![ Adewale Abati ](https://github.com/acekyd.png?size=200)
+**Domain:** AI-assisted engineering
 
-GitHub profile: https://github.com/acekyd
+**Project concept:** Explore developer-facing AI workflows, model integration boundaries, evaluation, and human review.
+
+**Status:** Concept repository for the ECO-SYS ecosystem. This repository does not yet claim a production implementation.
